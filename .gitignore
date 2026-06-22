@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# 에디터/툴
+.vscode/
+.idea/
+*.log
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
