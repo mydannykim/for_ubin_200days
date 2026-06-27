@@ -8,3 +8,10 @@
 
 # Claude Code 로컬 설정
 .claude/settings.local.json
+
+# ───────────────────────────────────────────
+# 개인 사진 · 편지 내용 — GitHub에 올리지 않음
+# ───────────────────────────────────────────
+timeline/
+love_reasons/
+letter.txt

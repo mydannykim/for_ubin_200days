@@ -15,11 +15,70 @@ const CONFIG = {
      season: 'winter' | 'spring' | 'summer' (계절 인디케이터/분위기용)
      사진: images/photo_001.jpg ~ photo_005.jpg 파일 추가하면 자동 표시  */
   TIMELINE: [
-    { date: "2024.12.12", day: "Day 1",   label: "연애 시작", comment: "우리가 처음 시작한 날 💕",       photo: "images/photo_001.jpg", season: "winter", special: false },
-    { date: "2025.01.??", day: "Day ??",  label: "",          comment: "겨울의 따뜻한 기억 ❄️",          photo: "images/photo_002.jpg", season: "winter", special: false },
-    { date: "2025.02.??", day: "Day ??",  label: "",          comment: "함께한 겨울 끝자락 🌨",           photo: "images/photo_003.jpg", season: "winter", special: false },
-    { date: "2025.03.??", day: "Day ??",  label: "",          comment: "봄이 왔어, 우리에게도 🌸",       photo: "images/photo_004.jpg", season: "spring", special: false },
-    { date: "2025.06.29", day: "Day 200", label: "오늘",      comment: "200일이나 함께했어 🎉",           photo: "images/photo_005.jpg", season: "summer", special: true  }
+    { date: "2025.11.29", day: "D-13",    label: "첫 데이트",               comment: "처음으로 데이트 한 날!",                   photo: "timeline/2025_11_29.jpg",  season: "winter", special: false },
+    { date: "2025.12.05", day: "D-7",    label: "자기 처음으로 활짝 웃은 날", comment: "자기 꼬시는데 이 그림도 한 몫 했지..?",    photo: "timeline/2025_12_05.jpg",  season: "winter", special: false },
+    { date: "2025.12.12", day: "Day 1",  label: "연애 시작",                comment: "우리가 처음 시작한 날 💕",                  photo: "", emoji: "💗",              season: "winter", special: true  },
+    { date: "2025.12.20", day: "Day 9",  label: "사귀고 첫 정식 데이트",     comment: "사귀고 일본가서 미아내 ㅜㅜ",               photo: "timeline/2025_12_20.jpg",  season: "winter", special: false },
+    { date: "2025.12.23", day: "Day 12", label: "따뜻해",                   comment: "보기만 해도 따뜻해 지는 사진",               photo: "timeline/2025_12_23.jpg",  season: "winter", special: false },
+    { date: "2025.12.25", day: "Day 14", label: "크리스마스!",              comment: "오똔데 내 선물 케잌",                       photo: "timeline/2025_12_25.jpg",  season: "winter", special: false },
+    { date: "2025.12.29", day: "Day 18", label: "크리스마스 마켓 구경",      comment: "넘 잼있었다 내년에 또 가장~",                photo: "timeline/2025_12_29.jpg",  season: "winter", special: false },
+    { date: "2026.01.01", day: "Day 21", label: "26년 첫 날",               comment: "이번 년도 잘 부탁해~",                      photo: "timeline/2026_01_01.jpg",  season: "winter", special: false },
+    { date: "2026.01.07", day: "Day 27", label: "157cm",                   comment: "자기 키 넘징..? ㅎㅎ",                     photo: "timeline/2026_01_07.jpg",  season: "winter", special: false },
+    { date: "2026.01.10", day: "Day 30", label: "처음으로 자기 운 날",       comment: "영화보면 잘 안운다매~~",                    photo: "timeline/2026_01_10.jpg",  season: "winter", special: false },
+    { date: "2026.01.11", day: "Day 31", label: "이쁘다1",                  comment: "브라우니 먹기 + 자기 엄청 삐진날 (환불...)", photo: "timeline/2026_01_11.jpg",  season: "winter", special: false },
+    { date: "2026.01.16", day: "Day 36", label: "유빈이 세례식",             comment: "매우매우 축하해!",                          photo: "timeline/2026_01_16.jpg",  season: "winter", special: false },
+    { date: "2026.01.17", day: "Day 37", label: "만화카페",                 comment: "우리 껌딱지...",                            photo: "timeline/2026_01_17.jpg",  season: "winter", special: false },
+    { date: "2026.01.20", day: "Day 40", label: "안경 시상식",              comment: "안경도 잘어울려 이뻐",                       photo: "timeline/2026_01_20.jpg",  season: "winter", special: false },
+    { date: "2026.01.24", day: "Day 44", label: "유빈이 첫 수련회",          comment: "앞으로 계속 쭉 오장",                       photo: "timeline/2026_01_24.jpg",  season: "winter", special: false },
+    { date: "2026.01.27", day: "Day 47", label: "두쫀쿠...",                comment: "두쫀쿠 먹으러 아픈데 오는거 맞아...?",        photo: "timeline/2026_01_27.jpg",  season: "winter", special: false },
+    { date: "2026.01.28", day: "Day 48", label: "이쁘다2",                  comment: "진짜 이뻐",                                photo: "timeline/2026_01_28.jpg",  season: "winter", special: false },
+    { date: "2026.01.31", day: "Day 51", label: "카메라 쓰윽...",            comment: "카메라 키면 몰래 오는거 알아",                photo: "timeline/2026_01_31.jpg",  season: "winter", special: false },
+    { date: "2026.02.02", day: "Day 53", label: "찜질방!",                  comment: "땀 뻘뻘... 잼있었어 또 가자!",               photo: "timeline/2026_02_02.jpg",  season: "winter", special: false },
+    { date: "2026.02.07", day: "Day 58", label: "볼빵빵",                   comment: "귀여웡",                                   photo: "timeline/2026_02_07.jpg",  season: "winter", special: false },
+    { date: "2026.02.10", day: "Day 61", label: "장기자랑",                 comment: "애교쟁이 무대 잘봤서",                       photo: "timeline/2026_02_10.jpg",  season: "winter", special: false },
+    { date: "2026.02.18", day: "Day 69", label: "찌릿",                     comment: "찌릿!",                                    photo: "timeline/2026_02_18.jpg",  season: "winter", special: false },
+    { date: "2026.02.21", day: "Day 72", label: "석촌호수",                 comment: "날씨 풀리면 석촌호수 걸으러 또 가자",          photo: "timeline/2026_02_21.jpg",  season: "winter", special: false },
+    { date: "2026.02.23", day: "Day 74", label: "반지💍",                   comment: "우리의 첫 반지야",                          photo: "timeline/2026_02_23.jpg",  season: "winter", special: true  },
+    { date: "2026.02.28", day: "Day 79", label: "잠깐 쉬러 올공",            comment: "날씨 빨리 시원해지면 올공 또 놀러가야징",       photo: "timeline/2026_02_28.jpg",  season: "winter", special: false },
+    { date: "2026.03.02", day: "Day 81", label: "개강 전 파티룸!",           comment: "종강 했으니까 우리 또 마니 놀러 다니자",        photo: "timeline/2026_03_02.jpg",  season: "spring", special: false },
+    { date: "2026.03.03", day: "Day 82", label: "이쁘다3",                  comment: "아이 이뻐!",                               photo: "timeline/2026_03_03.jpg",  season: "spring", special: false },
+    { date: "2026.03.06", day: "Day 85", label: "함박웃음",                 comment: "눈웃음 이쁘당",                             photo: "timeline/2026_03_06.jpg",  season: "spring", special: false },
+    { date: "2026.03.09", day: "Day 88", label: "토끼램프",                 comment: "토끼 램프 잘 쓰구 있징..?",                  photo: "timeline/2026_03_09.jpg",  season: "spring", special: false },
+    { date: "2026.03.10", day: "Day 89", label: "애기",                     comment: "애기야",                                   photo: "timeline/2026_03_10.jpg",  season: "spring", special: false },
+    { date: "2026.03.15", day: "Day 94", label: "볼빵빵",                   comment: "자기두 사랑니 뺐서?? ㅎㅎ",                  photo: "timeline/2026_03_15.jpg",  season: "spring", special: false },
+    { date: "2026.03.16", day: "Day 95", label: "내꺼야",                   comment: "자기 내꺼야... 명심해...",                   photo: "timeline/2026_03_16.jpg",  season: "spring", special: false },
+    { date: "2026.03.17", day: "Day 96", label: "망둥어",                   comment: "볼 말랑이야",                              photo: "timeline/2026_03_17.jpg",  season: "spring", special: false },
+    { date: "2026.03.21", day: "Day 100", label: "100일!",                  comment: "100일 축하해!!!",                          photo: "timeline/2026_03_21.jpg",  season: "spring", special: true  },
+    { date: "2026.03.25", day: "Day 104", label: "찍찍이 등장",              comment: "내 최애옷 찍찍이...",                       photo: "timeline/2026_03_25.jpg",  season: "spring", special: false },
+    { date: "2026.03.26", day: "Day 105", label: "이쁘다4",                 comment: "너무 이쁜 내 최애 사진",                     photo: "timeline/2026_03_26.jpg",  season: "spring", special: false },
+    { date: "2026.03.31", day: "Day 110", label: "위풍당당",                comment: "위풍당당! (쪼꼬매)",                        photo: "timeline/2026_03_31.jpg",  season: "spring", special: false },
+    { date: "2026.04.03", day: "Day 113", label: "꽃구경",                  comment: "누가 꽃이야!",                             photo: "timeline/2026_04_03.jpg",  season: "spring", special: false },
+    { date: "2026.04.04", day: "Day 114", label: "동글동글",                comment: "코도 동그래... 귀여워...",                   photo: "timeline/2026_04_04.jpg",  season: "spring", special: false },
+    { date: "2026.04.05", day: "Day 115", label: "밤 꽃구경",               comment: "담엔 비오기 전에가자 진짜 이뻐",              photo: "timeline/2026_04_05.jpg",  season: "spring", special: false },
+    { date: "2026.04.07", day: "Day 117", label: "가방 수여식",              comment: "내 가방 잘 쓰구 있지? 이쁘지?",              photo: "timeline/2026_04_07.jpg",  season: "spring", special: false },
+    { date: "2026.04.15", day: "Day 125", label: "장거리 커플",              comment: "앞으로 2주 이상 떨어지지마...",               photo: "timeline/2026_04_15.jpg",  season: "spring", special: false },
+    { date: "2026.04.22", day: "Day 132", label: "춤 자랑",                 comment: "아이 이뻐 너무 이쁘고 귀여워!!",              photo: "timeline/2026_04_22.jpg",  season: "spring", special: false },
+    { date: "2026.04.26", day: "Day 136", label: "또 삐짐...",               comment: "왜 볼 삐죽이야...",                         photo: "timeline/2026_04_26.jpg",  season: "spring", special: false },
+    { date: "2026.05.02", day: "Day 142", label: "먹보",                    comment: "안빼먹어 먹어 천천히 먹어 ㅋㅋ",              photo: "timeline/2026_05_02.jpg",  season: "spring", special: false },
+    { date: "2026.05.03", day: "Day 143", label: "이쁘다5",                 comment: "생얼도 더 이뻐!!",                          photo: "timeline/2026_05_03.jpg",  season: "spring", special: false },
+    { date: "2026.05.05", day: "Day 145", label: "일생일대의 고민",          comment: "내 최애 귀여운 사진...",                     photo: "timeline/2026_05_05.jpg",  season: "spring", special: false },
+    { date: "2026.05.09", day: "Day 149", label: "말랑이",                  comment: "말랑이야 나야... 선택해...",                 photo: "timeline/2026_05_09.jpg",  season: "spring", special: false },
+    { date: "2026.05.10", day: "Day 150", label: "또삐짐...",               comment: "또 삐졌어...",                             photo: "timeline/2026_05_10.jpg",  season: "spring", special: false },
+    { date: "2026.05.12", day: "Day 152", label: "다 내꺼야",               comment: "자기 다 먹어... 다 사줄게...",               photo: "timeline/2026_05_12.jpg",  season: "spring", special: false },
+    { date: "2026.05.14", day: "Day 154", label: "누가 고양이야!",           comment: "누가 돼지야!",                             photo: "timeline/2026_05_14.jpg",  season: "spring", special: false },
+    { date: "2026.05.22", day: "Day 162", label: "시험기간..",               comment: "바빴다... 나만..?",                        photo: "timeline/2026_05_22.jpg",  season: "spring", special: false },
+    { date: "2026.05.25", day: "Day 165", label: "커플티",                  comment: "우리 첫 커플티.. 고마웡...",                 photo: "timeline/2026_05_25.jpg",  season: "spring", special: false },
+    { date: "2026.05.26", day: "Day 166", label: "히히",                    comment: "커플사진...",                              photo: "timeline/2026_05_26.jpg",  season: "spring", special: false },
+    { date: "2026.05.27", day: "Day 167", label: "축제!",                   comment: "축제 잼있었지!! 담에 또 와줘",               photo: "timeline/2026_05_27.jpg",  season: "spring", special: false },
+    { date: "2026.05.29", day: "Day 169", label: "BOSS",                   comment: "아줌마...",                                photo: "timeline/2026_05_29.jpg",  season: "spring", special: false },
+    { date: "2026.06.03", day: "Day 174", label: "압로에 가봐요",            comment: "이때 진짜 귀엽고 이뻤는데...",               photo: "timeline/2026_06_03.jpg",  season: "summer", special: false },
+    { date: "2026.06.05", day: "Day 176", label: "졸려 ㅜㅜ",               comment: "만두도 먹구 졸리구... 귀여워",               photo: "timeline/2026_06_05.jpg",  season: "summer", special: false },
+    { date: "2026.06.06", day: "Day 177", label: "크앙",                    comment: "입 짱 커",                                 photo: "timeline/2026_06_06.jpg",  season: "summer", special: false },
+    { date: "2026.06.14", day: "Day 185", label: "화해의 날",               comment: "우리 싸우고 기념으로 찍은 사진 ㅋㅋ...",       photo: "timeline/2026_06_14.jpg",  season: "summer", special: false },
+    { date: "2026.06.18", day: "Day 189", label: "주모~",                   comment: "얼굴 동글동글 귀엽당...",                    photo: "timeline/2026_06_18.jpg",  season: "summer", special: false },
+    { date: "2026.06.21", day: "Day 192", label: "다 내꺼야...",             comment: "자기 많이 먹어...",                         photo: "timeline/2026_06_21.jpg",  season: "summer", special: false },
+    { date: "2026.06.24", day: "Day 195", label: "뭐여!",                   comment: "언능와... 보고싶어",                        photo: "timeline/2026_06_24.jpg",  season: "summer", special: false },
+    { date: "2026.06.29", day: "Day 200", label: "오늘",                    comment: "200일이나 함께했어 🎉",                      photo: "timeline/2026_06_29.jpg",  season: "summer", special: true  },
   ],
 
   /* ---- 계절 정보 (인디케이터 표시) ---- */
@@ -28,6 +87,22 @@ const CONFIG = {
     spring: { emoji: "🌸", name: "봄" },
     summer: { emoji: "☀️", name: "여름" }
   },
+
+  /* ---- 최애 사진 모음 데이터 ----
+     photo:   사진 경로 (love_reasons/photo_N.jpg)
+     caption: 사진 아래 짧은 캡션
+     사진 파일 위치: love_reasons/photo_1.jpg ~ photo_5.jpg  */
+  REASONS: [
+    { photo: "love_reasons/1.jpg", caption: "전설의 시작" },
+    { photo: "love_reasons/2.jpg", caption: "화장 이뻐" },
+    { photo: "love_reasons/3.jpg", caption: "흐음~~" },
+    { photo: "love_reasons/4.jpg", caption: "찍!" },
+    { photo: "love_reasons/5.jpg", caption: "졸령..." },
+    { photo: "love_reasons/6.jpg", caption: "똥머리 너무 이쁘당" },
+    { photo: "love_reasons/7.jpg", caption: "흡!" },
+    { photo: "love_reasons/8.jpg", caption: "애교쟁이" },
+    { photo: "love_reasons/9.jpg", caption: "으르렁..." },
+  ],
 
   /* ---- 편지 내용 - 나중에 여기만 교체 ---- */
   LETTER_CONTENT:
@@ -52,12 +127,17 @@ const CONFIG = {
     summer: "linear-gradient(160deg, #ff7a6b 0%, #ff9bb0 50%, #ffb3c8 100%)"
   },
 
-  /* ---- 블롭 배경 설정 ---- */
+  /* ---- 오로라 블롭 설정 ---- */
   BLOBS: [
-    { w: 420, h: 380, l: "65%",  t: "-12%", color: "#ffb3c6", dur: 18, delay: 0,  op: 0.26 },
-    { w: 310, h: 340, l: "-8%",  t: "55%",  color: "#ffc8dd", dur: 22, delay: 4,  op: 0.20 },
-    { w: 230, h: 210, l: "42%",  t: "68%",  color: "#cdb4db", dur: 14, delay: 8,  op: 0.18 },
-    { w: 270, h: 290, l: "12%",  t: "-8%",  color: "#ffafcc", dur: 20, delay: 11, op: 0.16 }
+    /* 큰 배경 오로라 오브 */
+    { w: 680, h: 520, l: "52%",  t: "-18%", color: "#ffb3c6", dur: 24, delay: 0,  op: 0.19 },
+    { w: 560, h: 640, l: "-14%", t: "28%",  color: "#cdb4db", dur: 30, delay: 4,  op: 0.17 },
+    { w: 520, h: 450, l: "28%",  t: "62%",  color: "#ff8fab", dur: 20, delay: 8,  op: 0.15 },
+    { w: 420, h: 480, l: "72%",  t: "52%",  color: "#b9a0e8", dur: 26, delay: 2,  op: 0.14 },
+    /* 밝은 포컬 포인트 오브 */
+    { w: 300, h: 280, l: "44%",  t: "26%",  color: "#ff6b9d", dur: 16, delay: 7,  op: 0.21 },
+    { w: 220, h: 240, l: "16%",  t: "8%",   color: "#f4a8d0", dur: 21, delay: 13, op: 0.18 },
+    { w: 180, h: 200, l: "74%",  t: "14%",  color: "#e0b4f5", dur: 17, delay: 6,  op: 0.16 }
   ]
 };
 
@@ -68,6 +148,7 @@ const CONFIG = {
 let currentQuizIndex = 0;
 let isTransitioning   = false; // 퀴즈 전환 중 중복 입력 방지
 let dotLitThresholds  = [];    // 각 다이아몬드의 선 점등 임계값(0~1)
+let photoPopupOpen    = false; // 라이트박스 열려 있으면 자동스크롤 중단
 
 
 /* ============================================================
@@ -80,15 +161,17 @@ function initBlobs() {
     CONFIG.BLOBS.forEach(cfg => {
       const blob = document.createElement('div');
       blob.className = 'blob';
+      const blurPx = Math.round(50 + cfg.w * 0.08); // 크기에 비례한 블러
       blob.style.cssText = `
         width:${cfg.w}px; height:${cfg.h}px;
         left:${cfg.l}; top:${cfg.t};
-        background: radial-gradient(circle at 38% 38%, ${cfg.color}cc, ${cfg.color}33);
+        background: radial-gradient(ellipse at 38% 38%, ${cfg.color}ee, ${cfg.color}88 40%, ${cfg.color}18 72%, transparent);
+        filter: blur(${blurPx}px);
         --dur:${cfg.dur}s; --op:${cfg.op};
         animation-delay:${cfg.delay}s, ${cfg.delay}s;
-        --x1:${rand(10,24)}px; --y1:-${rand(10,18)}px;
-        --x2:-${rand(12,20)}px; --y2:${rand(18,28)}px;
-        --x3:${rand(8,18)}px; --y3:-${rand(14,22)}px;
+        --x1:${rand(14,28)}px; --y1:-${rand(10,22)}px;
+        --x2:-${rand(12,24)}px; --y2:${rand(18,32)}px;
+        --x3:${rand(8,20)}px; --y3:-${rand(14,26)}px;
       `;
       container.prepend(blob);
     });
@@ -171,6 +254,7 @@ function onCorrectAnswer() {
     const card = document.getElementById('quiz-card');
 
     if (currentQuizIndex < CONFIG.QUIZ.length - 1) {
+      resetCardTilt(); // slide 전 틸트 초기화
       card.classList.add('slide-out');
 
       setTimeout(() => {
@@ -194,6 +278,7 @@ function onWrongAnswer() {
   const card  = document.getElementById('quiz-card');
   const input = document.getElementById('quiz-input');
 
+  resetCardTilt(); // 틸트 초기화 후 shake 적용
   card.classList.remove('shake');
   void card.offsetWidth;
   card.classList.add('shake');
@@ -273,6 +358,7 @@ function showTimeline() {
   loadSeasonBackgrounds();
   buildTimeline();
   buildNav();
+  buildReasons();
 
   // IntersectionObserver로 카드 등장 (즉시 등록)
   const observer = new IntersectionObserver(
@@ -304,8 +390,70 @@ function showTimeline() {
 
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onResize, { passive: true });
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: 'instant' });
   updateBackground(0);
+
+  // 자동 스크롤 설정
+  // reverseScrolling: 인트로 역방향 스크롤 중 true
+  let autoScrollPaused = true; // 역스크롤이 끝날 때까지 아래 방향 정지
+  let reverseScrolling = false;
+  let autoScrollTimer  = null;
+  function pauseAutoScroll() {
+    reverseScrolling = false; // 사용자 개입 시 역스크롤도 중단
+    autoScrollPaused = true;
+    clearTimeout(autoScrollTimer);
+    autoScrollTimer = setTimeout(() => { autoScrollPaused = false; }, 2500);
+  }
+  window.addEventListener('wheel',     pauseAutoScroll, { passive: true });
+  window.addEventListener('touchmove', pauseAutoScroll, { passive: true });
+  window.addEventListener('keydown', e => {
+    if ([' ','ArrowUp','ArrowDown','PageUp','PageDown','Home','End'].includes(e.key)) pauseAutoScroll();
+  });
+
+  // 레이아웃 확정 후: Day 200(맨 아래)으로 순간이동 → 빠르게 위로 역스크롤 → 자동스크롤 시작
+  // rAF 2번으로 레이아웃이 완전히 잡힌 직후에 이동 (500ms 대기로 상단이 보이던 문제 해결)
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    if (maxScroll <= 0) { autoScrollPaused = false; return; }
+
+    window.scrollTo({ top: maxScroll, behavior: 'instant' });
+    reverseScrolling = true;
+
+    (function reverseScrollTick() {
+      if (!reverseScrolling) return;
+      if (photoPopupOpen) { requestAnimationFrame(reverseScrollTick); return; }
+      if (window.scrollY > 0) {
+        // 상단 가까울수록 속도를 줄여 부드럽게 감속 (easing)
+        const easedSpeed = Math.max(2, Math.round(80 * Math.pow(Math.min(window.scrollY / 1200, 1), 1.4)));
+        window.scrollTo({ top: Math.max(0, window.scrollY - easedSpeed), behavior: 'instant' });
+        updateTimelineLine();
+        updateActiveNav();
+        requestAnimationFrame(reverseScrollTick);
+      } else {
+        reverseScrolling = false;
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        updateTimelineLine();
+        // 상단 도착 후 잠깐 멈추고 자동 스크롤 시작
+        setTimeout(() => { autoScrollPaused = false; }, 600);
+      }
+    })();
+  }));
+
+  // 자동스크롤은 '사랑하는 이유' 섹션 직전까지만
+  const reasonsSection = document.getElementById('reasons-section');
+  (function autoScrollTick() {
+    if (!autoScrollPaused && !photoPopupOpen) {
+      const stopY = reasonsSection
+        ? reasonsSection.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.15
+        : document.documentElement.scrollHeight - window.innerHeight;
+      if (window.scrollY < stopY) {
+        window.scrollTo({ top: Math.min(stopY, window.scrollY + 4), behavior: 'instant' });
+        updateTimelineLine();
+        updateActiveNav();
+      }
+    }
+    requestAnimationFrame(autoScrollTick);
+  })();
 }
 
 function buildTimeline() {
@@ -316,13 +464,13 @@ function buildTimeline() {
     div.className = `timeline-item${item.special ? ' special' : ''}`;
     div.dataset.index = i;
 
+    const hasEmoji = !!item.emoji;
     div.innerHTML = `
       <div class="timeline-dot"></div>
       <div class="timeline-card">
-        <div class="card-media">
-          <span class="media-emoji">📷</span>
-          <img src="${item.photo}" alt="${item.day}"
-               onerror="this.style.display='none'">
+        <div class="card-media${hasEmoji ? ' card-emoji-only' : ''}">
+          <span class="media-emoji">${item.emoji || '📷'}</span>
+          ${!hasEmoji ? `<img src="${item.photo}" alt="${item.day}" onerror="this.style.display='none'">` : ''}
         </div>
         <div class="card-body">
           <span class="timeline-day">${item.day}</span>
@@ -332,9 +480,83 @@ function buildTimeline() {
         </div>
       </div>
     `;
+    // 사진이 있는 카드 클릭 → 라이트박스
+    if (!hasEmoji && item.photo) {
+      const card = div.querySelector('.timeline-card');
+      card.style.cursor = 'pointer';
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        if (!img || img.style.display === 'none') return; // 이미지 로드 실패 시 무시
+        const lb    = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbCap = document.getElementById('lightbox-caption');
+        lbImg.src         = item.photo;
+        lbCap.textContent = item.label ? `${item.day} · ${item.label}` : item.day;
+        lb.classList.add('open');
+        photoPopupOpen = true;
+      });
+    }
+
     wrapper.appendChild(div);
   });
 }
+
+/* ---- 최애 사진 모음 (폴라로이드 갤러리) 생성 ---- */
+function buildReasons() {
+  const list = document.getElementById('reasons-list');
+  if (!list || !CONFIG.REASONS.length) return;
+
+  // 카드마다 살짝 다른 기울기 (자연스러운 사진첩 느낌)
+  const rotations = [-3.2, 2.1, -1.5, 3.8, -2.7];
+
+  CONFIG.REASONS.forEach((item, i) => {
+    const div = document.createElement('div');
+    div.className = 'gallery-item';
+    div.style.setProperty('--rot', `${rotations[i % rotations.length]}deg`);
+    div.style.setProperty('--delay', `${i * 0.12}s`);
+
+    div.innerHTML = `
+      <div class="polaroid" data-photo="${item.photo}" data-caption="${item.caption || ''}">
+        <div class="polaroid-photo">
+          ${item.photo ? `<img src="${item.photo}" alt="사진 ${i + 1}" onerror="this.style.display='none'">` : ''}
+        </div>
+        <p class="polaroid-caption">${item.caption || ''}</p>
+      </div>
+    `;
+    list.appendChild(div);
+  });
+
+  // 폴라로이드 클릭 → 라이트박스
+  list.querySelectorAll('.polaroid').forEach(card => {
+    card.addEventListener('click', () => {
+      const lb     = document.getElementById('lightbox');
+      const lbImg  = document.getElementById('lightbox-img');
+      const lbCap  = document.getElementById('lightbox-caption');
+      lbImg.src    = card.dataset.photo;
+      lbCap.textContent = card.dataset.caption;
+      lb.classList.add('open');
+    });
+  });
+
+  // 스크롤 등장 애니메이션
+  const observer = new IntersectionObserver(
+    entries => entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    }),
+    { threshold: 0.15 }
+  );
+  list.querySelectorAll('.gallery-item').forEach(el => observer.observe(el));
+}
+
+/* ---- 라이트박스 닫기 ---- */
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  photoPopupOpen = false;
+}
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('lightbox-backdrop').addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+});
 
 /* ---- 우측 날짜 네비게이터 생성 ---- */
 function buildNav() {
@@ -453,18 +675,77 @@ function buildWavyLine() {
     glowPath.style.strokeDashoffset = len;
     wrapper.dataset.waveLen = len;
 
-    // 각 다이아몬드가 선 위 어느 지점(길이 비율)에 있는지 → 선이 거기 닿으면 점등
-    dotLitThresholds = dotPts.map(pt => {
-      let bestL = 0, bestD = Infinity;
-      const steps = 160;
-      for (let s = 0; s <= steps; s++) {
-        const L = len * s / steps;
-        const P = pathEl.getPointAtLength(L);
-        const dd = Math.abs(P.y - pt.y) + Math.abs(P.x - pt.x) * 0.2;
-        if (dd < bestD) { bestD = dd; bestL = L; }
-      }
-      return bestL / len;
-    });
+    // Y위치 → path 실제 길이 룩업 테이블 (300샘플)
+    // 물결선은 좌우 이동이 있어 path-length와 Y가 비선형 → 이 테이블로 정확히 매핑
+    const SAMPLES = 300;
+    const waveLookup = [];
+    for (let s = 0; s <= SAMPLES; s++) {
+      const l  = (s / SAMPLES) * len;
+      const pt = pathEl.getPointAtLength(l);
+      waveLookup.push({ y: pt.y, len: l });
+    }
+    wrapper._waveLookup = waveLookup;
+
+    // 각 다이아몬드가 선 위 어느 지점에 있는지 → progress(=scrolled/wH)와 같은 단위(높이 비율)로 비교
+    dotLitThresholds = dotPts.map(pt => pt.y / wH);
+
+    // Day 200 이후 미래로 이어지는 꼬리 선 (그라디언트로 흐릿하게 사라짐)
+    const tailY0 = last.y + 48;  // 현재 path 끝점 (lead-out)
+    const tailY1 = last.y + 420; // 꼬리 끝 (흐릿하게 소멸)
+
+    const tailFadeGrad = document.createElementNS(NS, 'linearGradient');
+    tailFadeGrad.id = 'tailFade';
+    tailFadeGrad.setAttribute('x1', '0'); tailFadeGrad.setAttribute('x2', '0');
+    tailFadeGrad.setAttribute('y1', tailY0.toFixed(0));
+    tailFadeGrad.setAttribute('y2', tailY1.toFixed(0));
+    tailFadeGrad.setAttribute('gradientUnits', 'userSpaceOnUse');
+    tailFadeGrad.innerHTML = `
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.65)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>`;
+    defs.appendChild(tailFadeGrad);
+
+    const tailGlowGrad = document.createElementNS(NS, 'linearGradient');
+    tailGlowGrad.id = 'tailGlowFade';
+    tailGlowGrad.setAttribute('x1', '0'); tailGlowGrad.setAttribute('x2', '0');
+    tailGlowGrad.setAttribute('y1', tailY0.toFixed(0));
+    tailGlowGrad.setAttribute('y2', tailY1.toFixed(0));
+    tailGlowGrad.setAttribute('gradientUnits', 'userSpaceOnUse');
+    tailGlowGrad.innerHTML = `
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.10)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>`;
+    defs.appendChild(tailGlowGrad);
+
+    const tailD = `M ${centerX.toFixed(1)} ${tailY0.toFixed(1)} L ${centerX.toFixed(1)} ${tailY1.toFixed(1)}`;
+
+    const tailLen = tailY1 - tailY0; // 420px
+
+    const tailGlow = document.createElementNS(NS, 'path');
+    tailGlow.setAttribute('d', tailD);
+    tailGlow.setAttribute('fill', 'none');
+    tailGlow.setAttribute('stroke', 'url(#tailGlowFade)');
+    tailGlow.setAttribute('stroke-width', '4');
+    tailGlow.setAttribute('stroke-linecap', 'round');
+    tailGlow.id = 'timeline-tail-glow';
+    tailGlow.style.strokeDasharray  = tailLen;
+    tailGlow.style.strokeDashoffset = tailLen; // 처음엔 완전히 숨김
+    svg.appendChild(tailGlow);
+
+    const tailLine = document.createElementNS(NS, 'path');
+    tailLine.setAttribute('d', tailD);
+    tailLine.setAttribute('fill', 'none');
+    tailLine.setAttribute('stroke', 'url(#tailFade)');
+    tailLine.setAttribute('stroke-width', '1.8');
+    tailLine.setAttribute('stroke-linecap', 'round');
+    tailLine.id = 'timeline-tail';
+    tailLine.style.strokeDasharray  = tailLen;
+    tailLine.style.strokeDashoffset = tailLen; // 처음엔 완전히 숨김
+    svg.appendChild(tailLine);
+
+    // updateTimelineLine에서 참조할 수 있도록 wrapper에 저장
+    wrapper._tailY0  = tailY0;
+    wrapper._tailLen = tailLen;
+
+    svg.style.overflow = 'visible'; // wrapper 밖으로도 꼬리가 보이도록
   } catch (_) {
     const approx = wH * 1.25;
     pathEl.style.strokeDasharray  = approx;
@@ -497,6 +778,7 @@ function onScroll() {
     updateTimelineLine();
     updateParallax();
     updateActiveNav();
+    updateGalleryBg();
     scrollTicking = false;
   });
 }
@@ -575,11 +857,34 @@ function updateActiveNav() {
   if (best === activeIndex) return;
   activeIndex = best;
 
+  const nav = document.getElementById('timeline-nav');
   document.querySelectorAll('.nav-item').forEach((n, i) =>
     n.classList.toggle('active', i === best)
   );
+  // active 항목이 nav 중앙에 오도록 nav 자체를 스크롤
+  if (nav) {
+    const activeBtn = nav.children[best];
+    if (activeBtn) {
+      nav.scrollTop = activeBtn.offsetTop - nav.clientHeight / 2 + activeBtn.offsetHeight / 2;
+    }
+  }
   items.forEach((item, i) => item.classList.toggle('active-dot', i === best));
   updateSeason(CONFIG.TIMELINE[best].season);
+}
+
+/* ---- 갤러리 섹션 배경 & 계절 인디케이터 ---- */
+function updateGalleryBg() {
+  const section = document.getElementById('reasons-section');
+  const bgEl    = document.getElementById('bg-gallery');
+  const indicator = document.getElementById('season-indicator');
+  if (!section || !bgEl) return;
+
+  const rect = section.getBoundingClientRect();
+  // 섹션 상단이 화면 하단 20% 안에 들어오면 갤러리 배경 활성화
+  const inGallery = rect.top < window.innerHeight * 0.8 && rect.bottom > 0;
+
+  bgEl.classList.toggle('active', inGallery);
+  if (indicator) indicator.classList.toggle('hidden-for-gallery', inGallery);
 }
 
 /* ---- 계절 인디케이터 업데이트 ---- */
@@ -607,7 +912,7 @@ function updateTimelineLine() {
 
   const wrapperTop = wrapper.getBoundingClientRect().top + window.scrollY;
   const wrapperH   = wrapper.offsetHeight;
-  const scrolled   = window.scrollY - wrapperTop + window.innerHeight * 0.65;
+  const scrolled   = window.scrollY - wrapperTop + window.innerHeight * 0.5;
   const progress   = Math.min(Math.max(scrolled / wrapperH, 0), 1);
 
   const wavePath  = document.getElementById('timeline-wave');
@@ -615,7 +920,30 @@ function updateTimelineLine() {
   const glowPaths = document.querySelector('.timeline-svg path:first-of-type');
 
   if (wavePath && waveLen) {
-    const offset = waveLen * (1 - progress);
+    let offset;
+    const lookup = wrapper._waveLookup;
+    if (lookup) {
+      // 현재 Y위치(뷰포트 중앙)에 해당하는 실제 path 길이를 룩업 테이블로 정확히 계산
+      const targetY = scrolled; // wrapper 기준 Y 좌표
+      let pathLen = 0;
+      if (targetY <= lookup[0].y) {
+        pathLen = 0;
+      } else if (targetY >= lookup[lookup.length - 1].y) {
+        pathLen = waveLen;
+      } else {
+        for (let i = 0; i < lookup.length - 1; i++) {
+          if (lookup[i].y <= targetY && targetY <= lookup[i + 1].y) {
+            const dY = lookup[i + 1].y - lookup[i].y;
+            const t  = dY > 0 ? (targetY - lookup[i].y) / dY : 0;
+            pathLen  = lookup[i].len + t * (lookup[i + 1].len - lookup[i].len);
+            break;
+          }
+        }
+      }
+      offset = Math.max(0, waveLen - pathLen);
+    } else {
+      offset = waveLen * (1 - progress); // 룩업 테이블 없을 때 폴백
+    }
     wavePath.style.strokeDashoffset = offset;
     if (glowPaths && glowPaths !== wavePath) glowPaths.style.strokeDashoffset = offset;
   } else {
@@ -631,6 +959,17 @@ function updateTimelineLine() {
       if (th == null) return;
       item.classList.toggle('lit', progress >= th - 0.003);
     });
+  }
+
+  // 꼬리 선: Day 200 이후 scrolled가 tailY0을 지나면 그리기 시작
+  const tailLine = document.getElementById('timeline-tail');
+  const tailGlow = document.getElementById('timeline-tail-glow');
+  if (tailLine && wrapper._tailY0 != null) {
+    const tailScrolled = scrolled - wrapper._tailY0;
+    const tailProgress = Math.min(Math.max(tailScrolled / wrapper._tailLen, 0), 1);
+    const tailOffset   = wrapper._tailLen * (1 - tailProgress);
+    tailLine.style.strokeDashoffset = tailOffset;
+    if (tailGlow) tailGlow.style.strokeDashoffset = tailOffset;
   }
 }
 
@@ -707,3 +1046,48 @@ function launchConfetti() {
     if (Date.now() < end) requestAnimationFrame(frame);
   })();
 }
+
+
+/* ============================================================
+   퀴즈 카드 3D 틸트 효과 (마우스 추적)
+   ============================================================ */
+function resetCardTilt() {
+  const card = document.getElementById('quiz-card');
+  if (!card) return;
+  card.style.transform = '';
+  card.style.setProperty('--mx', '50%');
+  card.style.setProperty('--my', '30%');
+}
+
+function initQuizCard3D() {
+  const stage = document.getElementById('stage-quiz');
+  // 터치 기기는 hover 없으므로 제외
+  if (!stage || !window.matchMedia('(hover: hover)').matches) return;
+
+  stage.addEventListener('mousemove', e => {
+    if (isTransitioning) return;
+    const card = document.getElementById('quiz-card');
+    if (!card || card.classList.contains('shake')) return;
+
+    const rect = card.getBoundingClientRect();
+    const cx = rect.left + rect.width  / 2;
+    const cy = rect.top  + rect.height / 2;
+    // -1 ~ 1 범위로 정규화
+    const dx = Math.max(-1, Math.min(1, (e.clientX - cx) / (rect.width  / 2)));
+    const dy = Math.max(-1, Math.min(1, (e.clientY - cy) / (rect.height / 2)));
+    const maxTilt = 9;
+
+    card.style.transform =
+      `perspective(900px) rotateY(${(dx * maxTilt).toFixed(2)}deg) rotateX(${(-dy * maxTilt).toFixed(2)}deg) scale3d(1.012,1.012,1.012)`;
+
+    // 스페큘러 하이라이트 위치
+    const mx = ((e.clientX - rect.left) / rect.width  * 100).toFixed(1);
+    const my = ((e.clientY - rect.top)  / rect.height * 100).toFixed(1);
+    card.style.setProperty('--mx', mx + '%');
+    card.style.setProperty('--my', my + '%');
+  });
+
+  stage.addEventListener('mouseleave', resetCardTilt);
+}
+
+initQuizCard3D();

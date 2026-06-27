@@ -49,6 +49,9 @@
     <div class="bg-overlay"></div>
   </div>
 
+  <!-- 갤러리 섹션 전용 배경 (timeline-bg 밖 독립 레이어) -->
+  <div id="bg-gallery"></div>
+
   <section id="stage-timeline">
     <!-- 계절 인디케이터 (스크롤에 따라 변경) -->
     <div class="season-indicator" id="season-indicator">
@@ -72,6 +75,15 @@
       <!-- 타임라인 아이템은 script.js에서 동적 생성 -->
     </div>
 
+    <!-- ======== 4.5단계: 최애 사진 모음 (script.js에서 동적 생성) ======== -->
+    <div class="reasons-section" id="reasons-section">
+      <div class="reasons-header">
+        <p class="reasons-eyebrow">MY FAVORITE PHOTOS</p>
+        <h2 class="reasons-title">내 최애 사진 모음집</h2>
+      </div>
+      <div class="reasons-list" id="reasons-list"></div>
+    </div>
+
     <div class="timeline-end">
       <div class="heart-end" id="heart-end">💗</div>
       <p class="heart-label">편지 열어보기</p>
@@ -88,8 +100,20 @@
     <p class="letter-hint" id="letter-hint">바깥 화면을 누르면 타임라인으로 돌아가요 ✨</p>
   </section>
 
+  <!-- 라이트박스 -->
+  <div id="lightbox" aria-hidden="true">
+    <div id="lightbox-backdrop"></div>
+    <div id="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
   <!-- 파티클 컨테이너 (정답 효과용) -->
   <div id="particle-container"></div>
+
+  <!-- 필름 그레인 텍스처 오버레이 -->
+  <div id="grain-overlay" aria-hidden="true"></div>
 
   <!-- confetti CDN (편지 완료 후 효과) -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
